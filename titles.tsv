@@ -1,0 +1,32 @@
+claude/round4-haskell-function-types	fix(smart-read): show the type and comment of Haskell functions
+claude/round4-hermes-file-edits	fix(hermes): record the files a patch call changed, and mark failed calls
+claude/round4-kotlin-outline-delegation	fix(smart-read): read Kotlin classes that delegate to an object
+claude/round4-kotlin-wildcard-import	fix(smart-read): end a Kotlin wildcard import before the next comment
+claude/round4-more-lockfiles	fix(observer): leave out the bodies of 11 more kinds of lockfile
+claude/round4-my-work-shell-tools	fix(my-work): list commits and pull requests made in Hermes, OpenClaw, Qwen Code and Kiro on Windows
+claude/round4-parameter-comments	fix(smart-read): leave line comments out of one-line signatures
+claude/round4-php-property-hooks	fix(smart-read): list PHP 8.4 properties that have hooks
+claude/round4-prompt-context-local-day	fix(search): date the memories added to a prompt by the local day
+claude/round4-redact-azure-client-secrets	fix(redaction): redact Microsoft Entra ID (Azure AD) client secrets
+claude/round4-redact-base64-private-keys	fix(redaction): redact private keys encoded in base64
+claude/round4-redact-bedrock-keys	fix(redaction): redact Amazon Bedrock API keys
+claude/round4-redact-bitbucket-tokens	fix(redaction): redact Bitbucket access tokens and app passwords
+claude/round4-redact-chat-webhooks	fix(redaction): redact Zapier, Feishu, Google Chat, DingTalk and WeCom webhook URLs
+claude/round4-redact-cosign-private-keys	fix(redaction): redact private keys made by cosign
+claude/round4-redact-crates-nuget-keys	fix(redaction): redact crates.io tokens and NuGet keys
+claude/round4-redact-docker-config-auth	fix(redaction): redact registry logins in the Docker config
+claude/round4-redact-logic-apps-signatures	fix(redaction): redact the signature in Teams workflow and Logic Apps URLs
+claude/round4-redact-more-ai-keys	fix(redaction): redact Together, Jina, Cursor, Voyage and W&B API keys
+claude/round4-redact-more-credential-readers	fix(redaction): hide the output of more commands that print a stored secret
+claude/round4-redact-more-service-keys	fix(redaction): redact Dynatrace, Harness, EasyPost and Flutterwave keys
+claude/round4-redact-npmrc-passwords	fix(redaction): redact the _password and _auth logins of an .npmrc
+claude/round4-redact-openshift-tokens	fix(redaction): redact OpenShift access tokens
+claude/round4-rust-enum-variants	fix(smart-read): end a Rust enum variant's signature at the variant
+claude/round4-scss-interpolated-selectors	fix(smart-read): keep #{…} interpolation in SCSS signatures
+claude/round4-smart-read-extensions	fix(smart-read): outline .rake, .gemspec, .ino, .tpp, .sbt and .markdown files
+claude/round4-toml-header-signature	fix(smart-read): show only the header in a TOML table's signature
+claude/round4-triage-curl	fix(observer): see curl writes whose options are joined
+claude/round4-triage-deploys	fix(observer): see kubectl, helm, terraform and docker-compose writes
+claude/round4-triage-gh	fix(observer): see gh writes with -R, a joined -X, uploads and workflow runs
+claude/round4-wire-cut-private-keys	fix(wire): scrub a private key that was cut before its END line
+claude/round4-wire-service-tokens	fix(wire): scrub the keys of dozens more services
